@@ -1,0 +1,13 @@
+{
+  "name": "Aastro",
+  "source": "https://voidrunner3074.github.io/aastro-docs",
+  "docker_image": "starwalkn/aastro:0.11.1",
+  "version": "0.11.1",
+  "repository": "https://github.com/waskevin/tnas-app-aastro",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Aastro container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
