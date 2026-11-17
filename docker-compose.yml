@@ -1,9 +1,6 @@
 services:
   aastro:
-    image: 
-starwalkn/aastro
-:
-0.11.1
+    image: starwalkn/aastro:0.11.1
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
