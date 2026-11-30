@@ -45,7 +45,6 @@ docker run -d --name aastro --restart unless-stopped -e TZ=Asia/Shanghai starwal
 - 上游：https://voidrunner3074.github.io/aastro-docs
 - 镜像：https://hub.docker.com/r/starwalkn/aastro
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
