@@ -2,5 +2,9 @@ services:
   aastro:
     image: starwalkn/aastro:0.11.1
     restart: unless-stopped
+    ports:
+      - "10589:7805"
     environment:
       TZ: Asia/Shanghai
+    volumes:
+      - ./aastro.yaml:/etc/aastro/config.yaml:ro

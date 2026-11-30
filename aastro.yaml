@@ -1,0 +1,18 @@
+schema: v1
+gateway:
+  server:
+    port: 7805
+  admin:
+    port: 9090
+    bind_addr: 127.0.0.1
+  routing:
+    flows:
+      - path: /api/v1/ping
+        method: GET
+        aggregation:
+          strategy: array
+          best_effort: true
+        upstreams:
+          - name: example
+            hosts: https://example.com
+            path: /

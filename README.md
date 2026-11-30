@@ -22,8 +22,10 @@ Aastro 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name aastro --restart unless-stopped -e TZ=Asia/Shanghai starwalkn/aastro:0.11.1
+docker run -d --name aastro --restart unless-stopped -p 10589:7805 -e TZ=Asia/Shanghai -v "$PWD/aastro.yaml:/etc/aastro/config.yaml:ro" starwalkn/aastro:0.11.1
 ```
+
+The gateway listens on container port 7805. The included minimal configuration keeps the admin port bound to the container loopback interface; add routes to `aastro.yaml` for upstream services.
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 
@@ -50,6 +52,7 @@ docker run -d --name aastro --restart unless-stopped -e TZ=Asia/Shanghai starwal
 - README.md：项目说明与双架构部署说明。
 - pp-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
+- aastro.yaml：最小安全配置，默认不暴露管理端口。
 
 ## 仓库文件说明
 
